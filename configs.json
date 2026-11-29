@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.003",
-  "updated_at": "2026-11-29T22:02:12Z",
+  "config_version": "1.004",
+  "updated_at": "2026-11-29T22:03:15Z",
   "admob": {
     "enabled": true,
     "interstitial_unit": "ca-app-pub-9205335912964214\/5067375178",
