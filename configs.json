@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.001",
-  "updated_at": "2026-11-29T15:43:19Z",
+  "config_version": "1.002",
+  "updated_at": "2026-11-29T17:14:46Z",
   "admob": {
     "enabled": false,
     "interstitial_unit": "",
@@ -23,6 +23,24 @@
     "update_url": "",
     "changelog": ""
   },
-  "servers": [],
+  "servers": [
+    {
+      "id": "srv-1795972485996",
+      "name": "Server VIP",
+      "protocol": "ssh",
+      "link": "ssh:\/\/siodh1122:siodh1122@2.24.148.98:443#",
+      "icon_url": "https:\/\/flagcdn.com\/w80\/gb.png",
+      "enabled": true,
+      "country": "GB",
+      "tag": "",
+      "use": [],
+      "host": "2.24.148.98",
+      "port": 443,
+      "transport": "tcp",
+      "security": "none",
+      "note": "",
+      "order": 1
+    }
+  ],
   "configs": []
 }
