@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.001",
-  "updated_at": "2026-11-29T21:13:42Z",
+  "config_version": "1.002",
+  "updated_at": "2026-11-29T21:16:39Z",
   "admob": {
     "enabled": true,
     "interstitial_unit": "ca-app-pub-9205335912964214\/5067375178",
@@ -40,6 +40,23 @@
       "security": "none",
       "note": "",
       "order": 1
+    },
+    {
+      "id": "srv-1795986999018",
+      "name": "Server VIP 2",
+      "protocol": "ssh",
+      "link": "ssh:\/\/Abdullah1:Abdullah@185.166.39.160:443#Server+VIP+2",
+      "icon_url": "https:\/\/flagcdn.com\/w80\/fr.png",
+      "enabled": true,
+      "country": "FR",
+      "tag": "",
+      "use": [],
+      "host": "185.166.39.160",
+      "port": 443,
+      "transport": "tcp",
+      "security": "none",
+      "note": "",
+      "order": 2
     }
   ],
   "configs": []
