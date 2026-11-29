@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.012",
-  "updated_at": "2026-11-29T14:18:09Z",
+  "config_version": "1.001",
+  "updated_at": "2026-11-29T14:24:12Z",
   "admob": {
     "enabled": false,
     "interstitial_unit": "",
@@ -42,5 +42,15 @@
       "order": 1
     }
   ],
-  "configs": []
+  "configs": [
+    {
+      "id": "cfg-1795962252935",
+      "name": "100 ميجا فودافون",
+      "protocol": "ssh",
+      "link": "ssh:\/\/u3601_640a:p5a2572@2.24.155.212:443?sni=www.wa3i.net#",
+      "icon_url": "https:\/\/raw.githubusercontent.com\/ahmdbdalatyalnmany-spec\/configs\/HEAD\/images\/img1795962248637.png",
+      "enabled": true,
+      "subtitle": ""
+    }
+  ]
 }
