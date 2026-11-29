@@ -1,2 +1,0 @@
-ssh://u6376025895:5hsuwtoj@57.129.41.216:80?payload=GET+%2F+HTTP%2F1.1%5Bcrlf%5DHost%3A+ov-germany1.09vpn.com%5Bcrlf%5DUpgrade%3A+websocket%5Bcrlf%5D%5Bcrlf%5D#Server+VIP
-ssh://u3601_640a:p5a2572@2.24.155.212:443?sni=www.wa3i.net#
