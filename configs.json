@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.001",
-  "updated_at": "2026-11-29T19:03:39Z",
+  "config_version": "1.002",
+  "updated_at": "2026-11-29T19:03:49Z",
   "admob": {
     "enabled": false,
     "interstitial_unit": "",
