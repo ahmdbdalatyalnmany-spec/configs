@@ -1,7 +1,7 @@
 {
   "version": 2,
   "config_version": "1.012",
-  "updated_at": "2026-11-29T14:18:06Z",
+  "updated_at": "2026-11-29T14:18:09Z",
   "admob": {
     "enabled": false,
     "interstitial_unit": "",
@@ -42,15 +42,5 @@
       "order": 1
     }
   ],
-  "configs": [
-    {
-      "id": "cfg-1795959840291",
-      "name": "100 ميجا خطوط فودافون",
-      "protocol": "ssh",
-      "link": "ssh:\/\/u471519630:gb4108ph@2.24.148.98:2086?sni=www.emys.gov.eg&payload=GET+%2F+HTTP%2F1.1%5Bcrlf%5DHost%3A+ov-germany2.09vpn.com%5Bcrlf%5DUpgrade%3A+websocket%5Bcrlf%5D%5Bcrlf%5D#100+%D9%85%D9%8A%D8%AC%D8%A7+%D8%AE%D8%B7%D9%88%D8%B7+%D9%81%D9%88%D8%AF%D8%A7%D9%81%D9%88%D9%86",
-      "icon_url": "",
-      "enabled": true,
-      "subtitle": ""
-    }
-  ]
+  "configs": []
 }
