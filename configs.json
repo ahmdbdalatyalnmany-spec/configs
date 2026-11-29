@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.011",
-  "updated_at": "2026-11-29T14:05:04Z",
+  "config_version": "1.012",
+  "updated_at": "2026-11-29T14:18:06Z",
   "admob": {
     "enabled": false,
     "interstitial_unit": "",
@@ -43,15 +43,6 @@
     }
   ],
   "configs": [
-    {
-      "id": "cfg-1795958474106",
-      "name": "رفع راوتر وي",
-      "protocol": "ssh",
-      "link": "ssh:\/\/u5275974347:26ie2e7o@57.129.41.217:443?sni=www.nagwa.com#",
-      "icon_url": "",
-      "enabled": true,
-      "subtitle": "رفع راوتر وي الخلصان 10 جيجا"
-    },
     {
       "id": "cfg-1795959840291",
       "name": "100 ميجا خطوط فودافون",
