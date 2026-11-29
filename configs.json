@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.006",
-  "updated_at": "2026-11-29T13:11:18Z",
+  "config_version": "1.007",
+  "updated_at": "2026-11-29T13:21:14Z",
   "admob": {
     "enabled": false,
     "interstitial_unit": "",
@@ -42,5 +42,15 @@
       "order": 1
     }
   ],
-  "configs": []
+  "configs": [
+    {
+      "id": "cfg-1795958474106",
+      "name": "رفع راوتر وي",
+      "protocol": "ssh",
+      "link": "ssh:\/\/u5275974347:26ie2e7o@57.129.41.217:443?sni=www.nagwa.com#",
+      "icon_url": "",
+      "enabled": true,
+      "subtitle": "رفع راوتر وي الخلصان 10 جيجا"
+    }
+  ]
 }
