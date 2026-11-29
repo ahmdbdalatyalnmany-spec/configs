@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.5",
-  "updated_at": "2026-11-29T12:32:01Z",
+  "config_version": "1.1",
+  "updated_at": "2026-11-29T12:39:33Z",
   "admob": {
     "enabled": true,
     "interstitial_unit": "",
@@ -23,36 +23,6 @@
     "update_url": "",
     "changelog": ""
   },
-  "servers": [
-    {
-      "id": "srv-1795955512837",
-      "name": "Server VIP ✅",
-      "protocol": "vmess",
-      "link": "vmess:\/\/eyJ2IjoiMiIsInBzIjoiU2VydmVyIFZJUCDinIUiLCJhZGQiOiJ2bWVzczpcL1wvSUNBZ0lDQWdld29nSUNBZ0lDQWlkaUk2SUNJeUlpd0tJQ0FnSUNBZ0luQnpJam9nSW5VM01UZ3pNekU0TURreUlpd0tJQ0FnSUNBZ0ltRmtaQ0k2SUNKdmRpMW5aWEp0WVc1NU1pNHdPWFp3Ymk1amIyMGlMQW9nSUNBZ0lDQWljRzl5ZENJNklDSTRORFF6SWl3S0lDQWdJQ0FnSW1sa0lqb2dJbVV3WmpoaU5tTXhMVEE1T0dNdE5EazJNUzA0WWpkbExXSTNNbVpoWmpSbE56QXhaaUlzQ2lBZ0lDQWdJQ0poYVdRaU9pQWlNQ0lzQ2lBZ0lDQWdJQ0p1WlhRaU9pQWlkM01pTEFvZ0lDQWdJQ0FpY0dGMGFDSTZJQ0l2ZG0xbGMzTXZJaXdLSUNBZ0lDQWdJblI1Y0dVaU9pQWlibTl1WlNJc0NpQWdJQ0FnSUNKb2IzTjBJam9nSWlJc0NpQWdJQ0FnSUNKMGJITWlPaUFpZEd4eklncDlDZz09IiwicG9ydCI6IjQ0MyIsImlkIjoiZG85bmsxeHEiLCJhaWQiOiIwIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiIiwicGF0aCI6IiIsInRscyI6IiIsInNuaSI6IiJ9",
-      "icon_url": "https:\/\/raw.githubusercontent.com\/ahmdbdalatyalnmany-spec\/configs\/HEAD\/images\/img1795955460637.png",
-      "enabled": true,
-      "country": "",
-      "tag": "Server Protocol",
-      "use": [
-        "browsing"
-      ],
-      "host": "vmess:\/\/ICAgICAgewogICAgICAidiI6ICIyIiwKICAgICAgInBzIjogInU3MTgzMzE4MDkyIiwKICAgICAgImFkZCI6ICJvdi1nZXJtYW55Mi4wOXZwbi5jb20iLAogICAgICAicG9ydCI6ICI4NDQzIiwKICAgICAgImlkIjogImUwZjhiNmMxLTA5OGMtNDk2MS04YjdlLWI3MmZhZjRlNzAxZiIsCiAgICAgICJhaWQiOiAiMCIsCiAgICAgICJuZXQiOiAid3MiLAogICAgICAicGF0aCI6ICIvdm1lc3MvIiwKICAgICAgInR5cGUiOiAibm9uZSIsCiAgICAgICJob3N0IjogIiIsCiAgICAgICJ0bHMiOiAidGxzIgp9Cg==",
-      "port": 443,
-      "transport": "tcp",
-      "security": "",
-      "note": "",
-      "order": 1
-    }
-  ],
-  "configs": [
-    {
-      "id": "cfg-1795936952816",
-      "name": "رفع سرعه راوتر وي ✅",
-      "protocol": "ssh",
-      "link": "ssh:\/\/u3601_5c0d:pf6d3fb@2.24.155.212:443#%D8%B1%D9%81%D8%B9+%D8%B3%D8%B1%D8%B9%D9%87+%D8%B1%D8%A7%D9%88%D8%AA%D8%B1+%D9%88%D9%8A+%E2%9C%85",
-      "icon_url": "https:\/\/raw.githubusercontent.com\/ahmdbdalatyalnmany-spec\/configs\/HEAD\/images\/img1795940950581.png",
-      "enabled": true,
-      "subtitle": "رفع سرعه راوتر وي الخلصان جيجات"
-    }
-  ]
+  "servers": [],
+  "configs": []
 }
