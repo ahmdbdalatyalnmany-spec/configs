@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.005",
-  "updated_at": "2026-11-29T22:04:41Z",
+  "config_version": "1.006",
+  "updated_at": "2026-11-29T22:17:58Z",
   "admob": {
     "enabled": true,
     "interstitial_unit": "ca-app-pub-9205335912964214\/5067375178",
@@ -76,5 +76,15 @@
       "order": 3
     }
   ],
-  "configs": []
+  "configs": [
+    {
+      "id": "cfg-1795990678299",
+      "name": "100 ميجا فودافون",
+      "protocol": "ssh",
+      "link": "ssh:\/\/Abdullah1:Abdullah21@2.24.148.98:80#Server+VIP3",
+      "icon_url": "https:\/\/i.imgur.com\/Yi8gfVA.png",
+      "enabled": true,
+      "subtitle": "100 ميجا خطوط فودافون يوميا"
+    }
+  ]
 }
