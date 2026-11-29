@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.004",
-  "updated_at": "2026-11-29T20:05:21Z",
+  "config_version": "1.005",
+  "updated_at": "2026-11-29T20:09:19Z",
   "admob": {
     "enabled": true,
     "interstitial_unit": "ca-app-pub-9205335912964214\/1160240554",
@@ -33,7 +33,9 @@
       "enabled": true,
       "country": "DE",
       "tag": "",
-      "use": [],
+      "use": [
+        "browsing"
+      ],
       "host": "57.129.41.217",
       "port": 443,
       "transport": "tcp",
