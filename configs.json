@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.005",
-  "updated_at": "2026-11-29T20:09:19Z",
+  "config_version": "1.006",
+  "updated_at": "2026-11-29T20:19:40Z",
   "admob": {
     "enabled": true,
     "interstitial_unit": "ca-app-pub-9205335912964214\/1160240554",
@@ -44,5 +44,15 @@
       "order": 1
     }
   ],
-  "configs": []
+  "configs": [
+    {
+      "id": "cfg-1795983580185",
+      "name": "رفع سرعة راوتر اتصالات",
+      "protocol": "ssh",
+      "link": "ssh:\/\/u471519630:gb4108ph@57.129.41.217:443#Server+VIP",
+      "icon_url": "https:\/\/i.imgur.com\/cXUD5Q9.png",
+      "enabled": true,
+      "subtitle": "رفع سرعة راوتر اتصالات الخلصان"
+    }
+  ]
 }
