@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "config_version": "1.1",
-  "updated_at": "2026-11-29T12:39:33Z",
+  "config_version": "1.001",
+  "updated_at": "2026-11-29T12:56:34Z",
   "admob": {
-    "enabled": true,
+    "enabled": false,
     "interstitial_unit": "",
     "app_id": ""
   },
