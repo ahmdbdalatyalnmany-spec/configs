@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.011",
-  "updated_at": "2026-11-30T15:01:24Z",
+  "config_version": "1.001",
+  "updated_at": "2026-11-30T15:01:28Z",
   "admob": {
     "enabled": true,
     "interstitial_unit": "ca-app-pub-9205335912964214\/5067375178",
@@ -24,15 +24,5 @@
     "changelog": ""
   },
   "servers": [],
-  "configs": [
-    {
-      "id": "cfg-1796048947160",
-      "name": "رفع سرعه روتر وي الخلصان",
-      "protocol": "ssh",
-      "link": "ssh:\/\/Abdullah:Abdullah@2.24.148.98:443#Server+VIP",
-      "icon_url": "https:\/\/i.imgur.com\/R1KDJbb.png",
-      "enabled": true,
-      "subtitle": "تأكد ان الباقه فيها ايام"
-    }
-  ]
+  "configs": []
 }
