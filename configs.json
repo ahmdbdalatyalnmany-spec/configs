@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.010",
-  "updated_at": "2026-11-30T14:35:13Z",
+  "config_version": "1.011",
+  "updated_at": "2026-11-30T15:01:18Z",
   "admob": {
     "enabled": true,
     "interstitial_unit": "ca-app-pub-9205335912964214\/5067375178",
@@ -74,26 +74,6 @@
       "security": "none",
       "note": "",
       "order": 3
-    },
-    {
-      "id": "srv-1796047975648",
-      "name": "Server VIP 4",
-      "protocol": "ssh",
-      "link": "ssh:\/\/Abdullah211:Abdullah@187.127.107.105:443#Server+VIP+4",
-      "icon_url": "",
-      "enabled": true,
-      "country": "",
-      "tag": "",
-      "use": [
-        "browsing",
-        "gaming"
-      ],
-      "host": "187.127.107.105",
-      "port": 443,
-      "transport": "tcp",
-      "security": "none",
-      "note": "",
-      "order": 4
     }
   ],
   "configs": [
