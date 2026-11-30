@@ -1,4 +1,3 @@
 ssh://Abdullah1:Abdullah@2.24.148.98:443#Server+VIP
 ssh://Abdullah1:Abdullah@185.166.39.160:443#Server+VIP+2
-ssh://Abdullah1:Abdullah21@2.24.148.98:80#Server+VIP3
 ssh://Abdullah:Abdullah@2.24.148.98:443#Server+VIP
